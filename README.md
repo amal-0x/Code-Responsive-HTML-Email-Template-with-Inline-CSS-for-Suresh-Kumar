@@ -80,10 +80,6 @@ No build tools or dependencies are required.
 - CSS media queries
 - HTML presentation tables
 
-## Notes
-
-This project is an HTML email design. Browser rendering does not guarantee identical rendering across all email clients. Outlook and Apple Mail require separate testing.
-
 ## Author
 
 Amal P K
