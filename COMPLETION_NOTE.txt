@@ -1,0 +1,13 @@
+CLEARPATH DISPATCH — UPDATED PROJECT PACKAGE
+
+Included:
+- Updated newsletter.html with a robust single-column hero, separated Field Notes number blocks, and inline header checkmark (no remote header image dependency)
+- Supplied image assets
+- Updated browser screenshots at 288, 320, 480, 600, 768 and 1200px
+- Updated browser and email-client test matrix
+- Updated technical summary and source content/resource references
+
+Browser checks: Chromium; no horizontal overflow detected at the six tested widths.
+Email clients: Gmail desktop, Gmail mobile, Microsoft Outlook and Apple Mail remain NOT_TESTED. The Pixel 7 screenshot was used to identify the original rendering problems; the revised version still needs a fresh email-client test.
+
+Before final client handoff, send the revised full HTML as an email body and verify it in actual email clients. Then share the folder through Google Drive with Viewer access.

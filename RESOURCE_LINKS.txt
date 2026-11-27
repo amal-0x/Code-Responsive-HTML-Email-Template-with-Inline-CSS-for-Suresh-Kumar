@@ -1,0 +1,10 @@
+CLEARPATH DISPATCH — EDITORIAL RESOURCE DESTINATIONS
+The supplied newsletter links are public educational resources. Do not claim affiliation or endorsement.
+HTML foundations: https://developer.mozilla.org/en-US/docs/Web/HTML
+Responsive design: https://web.dev/learn/design
+Accessibility fundamentals: https://www.w3.org/WAI/fundamentals/
+The same responsive-design link is used by the hero CTA.
+
+Public editorial destinations were verified as accessible on 27 November 2026. Before publishing a live email, verify URLs again and use publicly hosted HTTPS image URLs rather than local paths.
+
+Public editorial destinations were verified as accessible on 27 November 2026. Before publishing a live email, verify URLs again and use publicly hosted HTTPS image URLs rather than local paths.

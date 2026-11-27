@@ -1,0 +1,56 @@
+CLEARPATH DISPATCH | ISSUE 08 | NEWSLETTER CONTENT AND STYLE GUIDE
+
+PURPOSE
+A concise educational email featuring three publicly accessible resources on HTML, responsive design and digital accessibility. Audience: early-career designers and developers. Tone: clear, encouraging, informative. Avoid implying third-party endorsement or a paid subscription.
+
+SUBJECT: Small steps. Better digital experiences. | Clearpath Dispatch
+PREHEADER: Three practical resources for building thoughtful interfaces, one at a time.
+
+BRAND AND SPACING
+Brand name: Clearpath Dispatch
+Logo file: ASSETS/clearpath_logo.png (410 x 92); editable original also supplied.
+Primary/navy #142B36; text #203846; accent green #167B68; mint #DFF4EB; canvas #F5F3ED; peach #FAE4D1; muted #61737C; white #FFFFFF; border #DDE6E1.
+Type: Arial, Helvetica, sans-serif fallback. Headlines bold 32-38px desktop / 29-34px mobile; main body 15-17px, line-height 1.45-1.55; small labels 12-13px.
+Email body: 100% width neutral canvas, centered max-width 600px; all structural layout in presentation tables. Header 24-32px horizontal padding; content 24px padding; cards 12-16px inset; 16-24px spacing between modules. Primary CTA min-height 44px, contrast with white text. No external stylesheets or JavaScript. Core presentation and typography rules must be inline. A limited embedded <style> block may contain optional responsive @media rules at 320px, 480px and 768px only; all core styling remains inline. Mobile: fluid single-column cards; images scale to 100% of available width without horizontal overflow. Reproduce layout hierarchy and content from desktop_1440.png (600px centered email), desktop_600.png (isolated email) and mobile_390.png, accommodating email-client restrictions. The maximum email content width is 600px.
+
+COPY — EXACT CONTENT
+Header: clearpath | ISSUE 08
+Eyebrow: THE WEEKLY EDIT
+Hero headline: Small steps. Better digital experiences.
+Hero body: Three practical resources for building thoughtful interfaces, one at a time.
+Hero CTA: EXPLORE THE EDIT
+Hero CTA destination: https://web.dev/learn/design
+Section eyebrow: IN THIS ISSUE
+Section headline: Three reads worth saving
+Card 1 heading: HTML foundations
+Card 1 description: Clear structure is the start of every reliable page.
+Card 1 CTA: READ RESOURCE
+Card 1 link: https://developer.mozilla.org/en-US/docs/Web/HTML
+Card 2 heading: Responsive by design
+Card 2 description: Build interfaces that adapt to the people using them.
+Card 2 CTA: READ RESOURCE
+Card 2 link: https://web.dev/learn/design
+Card 3 heading: Accessibility first
+Card 3 description: Small choices that make digital spaces more inclusive.
+Card 3 CTA: READ RESOURCE
+Card 3 link: https://www.w3.org/WAI/fundamentals/
+Footer heading: KEEP MAKING PROGRESS
+Footer message: One useful idea at a time.
+Footer signature: Clearpath Dispatch • Curated learning notes
+
+ARTWORK AND ALT TEXT
+ASSETS/clearpath_logo.png — "Clearpath Dispatch logo"
+ASSETS/hero_fieldnotes.png — "Illustrated newsletter layout with resource cards and a check mark"
+ASSETS/feature_html_foundations.png — "Illustration of HTML foundations in a browser window"
+ASSETS/feature_responsive_layout.png — "Illustration of responsive layout in a browser window"
+ASSETS/feature_accessible_design.png — "Illustration of accessible design in a browser window"
+Use only the graphics needed to recreate the reference without redundant decorative alt. All supplied illustrations are original project assets. Artwork can be cropped to fit; do not distort aspect ratios.
+
+IMPLEMENTATION NOTE
+The reference artwork is a visual specification. The final HTML email must recreate its text, information hierarchy, shapes, colors and fluid responsive structure in email-compatible tables; rasterized full-email screenshots are not an acceptable implementation. Link targets are public educational resources and should not be presented as Clearpath-owned pages.
+
+RESPONSIVE IMPLEMENTATION CONSTRAINTS
+Use max-width:600px tables with fluid width attributes. Main structure must work without media queries; media queries at 320px, 480px and 768px can refine responsive spacing, image scaling and stacking in clients that support them. Place default padding/typography/visual presentation inline. Do not depend on media queries for essential content. Use mobile overflow and image checks at 1200px, 768px, 480px and 320px browser widths.
+
+TESTING INTEGRITY
+Record browser name/version and actual screenshots for all four widths. Record email-client test status as PASS, FAIL or NOT_TESTED for Gmail, Outlook and Apple Mail. Do not assert email-client support without opening rendered emails in those specific clients. For external images in delivered hosted email, provide HTTPS hosting URLs before live email delivery; local asset paths suffice for the packaged browser verification.
