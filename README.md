@@ -4,7 +4,7 @@ A responsive HTML email newsletter featuring practical resources on HTML foundat
 
 ## Preview
 
-Live preview: https://amal-0x.github.io/justfiles/newsletter.html
+Live preview: https://amal-0x.github.io/Code-Responsive-HTML-Email-Template-with-Inline-CSS-for-Suresh-Kumar/newsletter.html
 
 ## Features
 
